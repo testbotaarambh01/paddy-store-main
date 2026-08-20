@@ -1,0 +1,58 @@
+const products = [
+  {
+    id: 1,
+    name: "Paddy",
+    shortName: "PA",
+    category: "Grains",
+    price: 120,
+    unit: "kg",
+    description: "Premium quality paddy processed with care for the best yield and taste.",
+  },
+  {
+    id: 2,
+    name: "Greengram",
+    shortName: "GG",
+    category: "Pulses",
+    price: 140,
+    unit: "kg",
+    description: "Fresh green gram, high in protein and cleaned for immediate cooking.",
+  },
+  {
+    id: 3,
+    name: "Redgram",
+    shortName: "RG",
+    category: "Pulses",
+    price: 160,
+    unit: "kg",
+    description: "Superior quality red gram (Toor Dal), essential for daily balanced nutrition.",
+  },
+  {
+    id: 4,
+    name: "Rice",
+    shortName: "RI",
+    category: "Grains",
+    price: 80,
+    unit: "kg",
+    description: "Fine grain rice, polished and aged for the perfect fluffy texture.",
+  },
+  {
+    id: 5,
+    name: "Pasupu",
+    shortName: "TU",
+    category: "Spices",
+    price: 250,
+    unit: "kg",
+    description: "Pure turmeric powder with high curcumin content and natural aroma.",
+  },
+  {
+    id: 6,
+    name: "Karam",
+    shortName: "CP",
+    category: "Spices",
+    price: 300,
+    unit: "kg",
+    description: "Authentic chili powder made from sun-dried chilies for vibrant color and spice.",
+  },
+];
+
+export default products;
